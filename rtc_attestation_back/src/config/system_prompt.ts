@@ -13,7 +13,7 @@ export function loadSystemPrompt(): string {
 			list = '';
 		}
 		const prompt = fs.readFileSync(promptPath, 'utf-8');
-		return `${prompt}\n${list && `Список квартир: \n${list}`}`;
+		return `${prompt}\n${list && `Вот список: \n${list}`}`;
 	} catch (err) {
 		console.error('Failed to load system_prompt.txt', err);
 		return 'Ты – консультант по недвижимости. Отвечай вежливо и по делу.';
